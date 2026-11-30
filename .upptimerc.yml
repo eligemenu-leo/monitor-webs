@@ -2,8 +2,6 @@ owner: eligemenu-leo
 repo: monitor-webs
 
 sites:
-  - name: Servidor (panel Plesk)
-    url: https://circube.es:8443/login_up.php
   - name: Albergue Hostel Gascona
     url: https://alberguehostelgascona.es/
   - name: Club de Guisanderas
